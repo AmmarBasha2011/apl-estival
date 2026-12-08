@@ -1,0 +1,20 @@
+{
+  "name": "estival",
+  "package": "estival",
+  "version": "1.0.0",
+  "title": "مكتبة estival — مكتبة estival للغة APL للغة APL",
+  "description": "مكتبة estival للغة APL. كلمات عربية للغة APL تلف حزمة estival.",
+  "entry": "estival_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "estival"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "estival"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-estival"
+}
