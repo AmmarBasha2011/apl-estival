@@ -3,7 +3,7 @@
  "package": "estival",
  "version": "1.0.0",
  "title": "مكتبة estival للغة APL",
- "description": "مكتبة estival للغة APL. كلمات عربية للغة APL تلف حزمة estival.",
+ "description": "أدوات البرمجة الاحتمالية للنماذج الوبائية بأسماء عربية: التوزيعات المسبقة وتحويلها إلى PyMC.",
  "entry": "estival_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
